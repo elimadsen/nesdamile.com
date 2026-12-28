@@ -39,7 +39,7 @@ svg { display: block; }
 
 /* Top bar */
 .bar { display: flex; align-items: center; justify-content: space-between; padding-block: 18px; }
-.mark { width: 40px; height: 40px; }
+.mark { width: 48px; height: 48px; }
 .motion-btn, .filter {
   font: inherit;
   color: var(--text);
@@ -73,7 +73,7 @@ svg { display: block; }
 
 /* The logo: every letter swaps to its mirrored slot, orbiting the middle A.
    --a / --b are the two x positions, --h is the height of its arc. */
-.logo path { fill: none; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.logo path { fill-rule: evenodd; }
 .logo .x { transform: translateX(var(--a)); }
 .logo.is-eli .x { transform: translateX(var(--b)); }
 .logo .f { transform-box: fill-box; transform-origin: center; }
@@ -83,20 +83,20 @@ svg { display: block; }
 .motion .logo.is-eli .f { animation: flip-out 1.3s var(--ease) var(--d) both; }
 .motion .logo.is-back .f { animation: flip-back 1.3s var(--ease) var(--d) both; }
 
-.l0 { --a: 22px;  --b: 437px; --h: -74px; --d: 0s; }
-.l1 { --a: 78px;  --b: 387px; --h: -58px; --d: 0.07s; }
-.l2 { --a: 128px; --b: 335px; --h: -42px; --d: 0.14s; }
-.l3 { --a: 180px; --b: 279px; --h: -26px; --d: 0.21s; }
-.l4 { --a: 236px; --b: 219px; --h: 0px;   --d: 0.21s; }
-.l5 { --a: 296px; --b: 155px; --h: 26px;  --d: 0.21s; }
-.l6 { --a: 360px; --b: 107px; --h: 42px;  --d: 0.14s; }
-.l7 { --a: 382px; --b: 59px;  --h: 58px;  --d: 0.07s; }
-.l8 { --a: 430px; --b: 9px;   --h: 74px;  --d: 0s; }
-.l0 path, .l8 path { stroke: #8f6fe0; }
-.l1 path, .l7 path { stroke: #9f7cf2; }
-.l2 path, .l6 path { stroke: #ae8bff; }
-.l3 path, .l5 path { stroke: #c4a8ff; }
-.l4 path { stroke: #f6efff; }
+.l0 { --a: 8px; --b: 376px; --h: -64px; --d: 0s; }
+.l1 { --a: 60px; --b: 334px; --h: -50px; --d: 0.07s; }
+.l2 { --a: 101px; --b: 288px; --h: -36px; --d: 0.14s; }
+.l3 { --a: 147px; --b: 239px; --h: -22px; --d: 0.21s; }
+.l4 { --a: 190px; --b: 182px; --h: 0px; --d: 0.21s; }
+.l5 { --a: 248px; --b: 124px; --h: 22px; --d: 0.21s; }
+.l6 { --a: 312px; --b: 87px; --h: 36px; --d: 0.14s; }
+.l7 { --a: 333px; --b: 48px; --h: 50px; --d: 0.07s; }
+.l8 { --a: 371px; --b: 4px; --h: 64px; --d: 0s; }
+.l0 path, .l8 path { fill: #8a66e8; }
+.l1 path, .l7 path { fill: #9d7bf4; }
+.l2 path, .l6 path { fill: #b194ff; }
+.l3 path, .l5 path { fill: #cbb6ff; }
+.l4 path { fill: #fff; }
 
 @keyframes arc-out {
   0%   { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }

@@ -1,5 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <rect width="40" height="40" rx="10" fill="#1d1628"/>
-  <path d="M13 28 20 11l7 17M15.8 22.5h8.4" stroke="#f6efff" stroke-width="3.4"/>
-  <path d="M6 17A14.5 14.5 0 0 1 28 8M34 23A14.5 14.5 0 0 1 12 32" stroke="#ae8bff" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- An N folded from one ribbon, set in a bevelled hexagon. The diagonal is the ribbon's back, turned over like the name. -->
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38226f"/><stop offset="1" stop-color="#170c33"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="#9c86d8"/><stop offset=".68" stop-color="#fff"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="1" x2="0" y2="0"><stop offset=".3" stop-color="#9c86d8"/><stop offset=".68" stop-color="#fff"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f66ff"/><stop offset="1" stop-color="#b698ff"/></linearGradient>
+  </defs>
+  <path d="M32.0 0.5 59.3 16.2 53.7 19.5 32.0 7.0Z" fill="#a585fb"/>
+  <path d="M59.3 16.2 59.3 47.8 53.7 44.5 53.7 19.5Z" fill="#6d49d0"/>
+  <path d="M59.3 47.8 32.0 63.5 32.0 57.0 53.7 44.5Z" fill="#4a2fa0"/>
+  <path d="M32.0 63.5 4.7 47.8 10.3 44.5 32.0 57.0Z" fill="#5a3ab8"/>
+  <path d="M4.7 47.8 4.7 16.2 10.3 19.5 10.3 44.5Z" fill="#8461ea"/>
+  <path d="M4.7 16.2 32.0 0.5 32.0 7.0 10.3 19.5Z" fill="#d6c5ff"/>
+  <path d="M32.0 7.0 53.7 19.5 53.7 44.5 32.0 57.0 10.3 44.5 10.3 19.5Z" fill="url(#face)"/>
+  <path d="M19 17.5 28 32V46.5H19Z" fill="url(#l)"/>
+  <path d="M45 46.5 36 32V17.5H45Z" fill="url(#r)"/>
+  <path d="M19 17.5H28L45 46.5H36Z" fill="url(#back)"/>
 </svg>
