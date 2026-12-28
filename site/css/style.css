@@ -39,7 +39,7 @@ svg { display: block; }
 
 /* Top bar */
 .bar { display: flex; align-items: center; justify-content: space-between; padding-block: 18px; }
-.mark { width: 48px; height: 48px; }
+.mark { width: 60px; height: 60px; margin-block: -6px; }
 .motion-btn, .filter {
   font: inherit;
   color: var(--text);

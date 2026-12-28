@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- A cube with the first letter of the name backwards (N) and forwards (E). -->
+  <!-- N and E sharing one stem. The frame sits the same distance from the letters on all six sides. -->
   <defs>
-    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6c5ff"/><stop offset="1" stop-color="#a07cff"/></linearGradient>
-    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4a2f96"/><stop offset="1" stop-color="#2b1a5e"/></linearGradient>
-    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7f5ae6"/><stop offset="1" stop-color="#5433b3"/></linearGradient>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="4" y1="8" x2="60" y2="56"><stop stop-color="#e7b0ff"/><stop offset="1" stop-color="#8b62ff"/></linearGradient>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><path d="M0 0H64V64H0Z" fill="#fff"/><path d="M36.06 4.01H42.86L38.27 16.61H31.47Z" fill="#000"/><g transform="rotate(180 32 32)"><path d="M36.06 4.01H42.86L38.27 16.61H31.47Z" fill="#000"/></g></mask>
   </defs>
-  <path d="M32 1 58.8 16.5 32 32 5.2 16.5Z" fill="url(#t)"/>
-  <path d="M5.2 16.5 32 32V63L5.2 47.5Z" fill="url(#l)"/>
-  <path d="M58.8 16.5 32 32V63L58.8 47.5Z" fill="url(#r)"/>
-  <path d="M5.8 16.9 32 32 58.2 16.9M32 32V62.3" fill="none" stroke="#e6dbff" stroke-width="1.2" stroke-linejoin="round"/>
-  <path transform="matrix(.422 .2436 0 .376 9.7 23.95)" d="M0 56V0H12L31 35V0H42V56H30L11 21V56Z" fill="#fff"/>
-  <path transform="matrix(.46 -.2656 0 .376 37.35 33.7)" d="M0 0H35L31 11H11V22.5H30L26 33.5H11V45H35L31 56H0Z" fill="#fff"/>
+  <path d="M11.04 10.31 52.96 10.31 60.85 32.00 52.96 53.69 11.04 53.69 3.15 32.00Z" fill="#1a1029"/>
+  <path d="M9.43 8.01 54.57 8.01 63.30 32.00 54.57 55.99 9.43 55.99 0.70 32.00ZM12.65 12.61 51.35 12.61 58.40 32.00 51.35 51.39 12.65 51.39 5.60 32.00Z" fill="url(#g)" fill-rule="evenodd" mask="url(#m)"/>
+  <g transform="translate(16.29 17.81) scale(0.5067)"><path d="M0 56V0H12L31 35V0H42V56H30L11 21V56Z" fill="#fff"/><path d="M42 0H62.00L66 11H42ZM42 22.5H62V33.5H42ZM42 45H66L62.00 56H42Z" fill="#cf9bff"/></g>
 </svg>
