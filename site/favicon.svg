@@ -1,19 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- An N folded from one ribbon, set in a bevelled hexagon. The diagonal is the ribbon's back, turned over like the name. -->
+  <!-- A cube with the first letter of the name backwards (N) and forwards (E). -->
   <defs>
-    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38226f"/><stop offset="1" stop-color="#170c33"/></linearGradient>
-    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="#9c86d8"/><stop offset=".68" stop-color="#fff"/></linearGradient>
-    <linearGradient id="r" x1="0" y1="1" x2="0" y2="0"><stop offset=".3" stop-color="#9c86d8"/><stop offset=".68" stop-color="#fff"/></linearGradient>
-    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f66ff"/><stop offset="1" stop-color="#b698ff"/></linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6c5ff"/><stop offset="1" stop-color="#a07cff"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4a2f96"/><stop offset="1" stop-color="#2b1a5e"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7f5ae6"/><stop offset="1" stop-color="#5433b3"/></linearGradient>
   </defs>
-  <path d="M32.0 0.5 59.3 16.2 53.7 19.5 32.0 7.0Z" fill="#a585fb"/>
-  <path d="M59.3 16.2 59.3 47.8 53.7 44.5 53.7 19.5Z" fill="#6d49d0"/>
-  <path d="M59.3 47.8 32.0 63.5 32.0 57.0 53.7 44.5Z" fill="#4a2fa0"/>
-  <path d="M32.0 63.5 4.7 47.8 10.3 44.5 32.0 57.0Z" fill="#5a3ab8"/>
-  <path d="M4.7 47.8 4.7 16.2 10.3 19.5 10.3 44.5Z" fill="#8461ea"/>
-  <path d="M4.7 16.2 32.0 0.5 32.0 7.0 10.3 19.5Z" fill="#d6c5ff"/>
-  <path d="M32.0 7.0 53.7 19.5 53.7 44.5 32.0 57.0 10.3 44.5 10.3 19.5Z" fill="url(#face)"/>
-  <path d="M19 17.5 28 32V46.5H19Z" fill="url(#l)"/>
-  <path d="M45 46.5 36 32V17.5H45Z" fill="url(#r)"/>
-  <path d="M19 17.5H28L45 46.5H36Z" fill="url(#back)"/>
+  <path d="M32 1 58.8 16.5 32 32 5.2 16.5Z" fill="url(#t)"/>
+  <path d="M5.2 16.5 32 32V63L5.2 47.5Z" fill="url(#l)"/>
+  <path d="M58.8 16.5 32 32V63L58.8 47.5Z" fill="url(#r)"/>
+  <path d="M5.8 16.9 32 32 58.2 16.9M32 32V62.3" fill="none" stroke="#e6dbff" stroke-width="1.2" stroke-linejoin="round"/>
+  <path transform="matrix(.422 .2436 0 .376 9.7 23.95)" d="M0 56V0H12L31 35V0H42V56H30L11 21V56Z" fill="#fff"/>
+  <path transform="matrix(.46 -.2656 0 .376 37.35 33.7)" d="M0 0H35L31 11H11V22.5H30L26 33.5H11V45H35L31 56H0Z" fill="#fff"/>
 </svg>
